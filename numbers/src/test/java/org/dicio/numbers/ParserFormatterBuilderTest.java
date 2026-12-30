@@ -1,5 +1,6 @@
 package org.dicio.numbers;
 
+import org.dicio.numbers.unit.Number;
 import org.junit.Test;
 
 import java.util.Locale;
@@ -50,6 +51,29 @@ public class ParserFormatterBuilderTest {
                 npf.pronounceNumber(42534).places(0).shortScale(false).scientific(false).ordinal(false).get());
         assertEquals(pfp.parser.extractNumber(pfp.parser.tokenize("primero veinticuatro tres coma dos"), false, false, false).invoke(),
                 npf.extractNumber("hola primero veinticuatro tres coma dos").shortScale(false).preferOrdinal(false).integerOnly(false).parseFirst());
+    }
+
+    @Test
+    public void parserFormatterPairForLocalePortuguese() {
+        for (final Locale locale : new Locale[]{new Locale("pt"), new Locale("pt", "PT")}) {
+            final ParserFormatterPair pfp = parserFormatterPairForLocale(locale);
+            assertNotNull(pfp);
+            assertNotNull(pfp.formatter);
+            assertNotNull(pfp.parser);
+        }
+    }
+
+    @Test
+    public void numberParserFormatterConstructorPortuguese() {
+        final Locale portuguese = new Locale("pt", "PT");
+        final ParserFormatter npf = new ParserFormatter(portuguese);
+        final ParserFormatterPair pfp = parserFormatterPairForLocale(portuguese);
+
+        assertEquals(pfp.formatter.pronounceNumber(42534, 0, false, false, false),
+                npf.pronounceNumber(42534).places(0).shortScale(false).scientific(false).ordinal(false).get());
+        assertEquals(pfp.parser.extractNumber(pfp.parser.tokenize("primeiro vinte e quatro três vírgula dois"), false, false, false).invoke(),
+                npf.extractNumber("olá primeiro vinte e quatro três vírgula dois").shortScale(false).preferOrdinal(false).integerOnly(false).parseFirst());
+        assertEquals(new Number(24), npf.extractNumber("olá vinte e quatro").parseFirst());
     }
 
     @Test(expected = IllegalArgumentException.class)

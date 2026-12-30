@@ -1,0 +1,561 @@
+{
+  "spaces": " \t\n\f\r:;_!?<>|=()[]{}»«*~^`'\"",
+  "characters_as_word": "%‰#+.,\\/°ºª",
+  "raw_number_categories": [
+    "number",
+    "raw"
+  ],
+  "plural_endings": [],
+  "word_matches": [
+    {
+      "categories": [
+        "ignore"
+      ],
+      "values": [
+        "e"
+      ]
+    },
+    {
+      "categories": [
+        "thousand_separator",
+        "ignore"
+      ],
+      "values": [
+        "."
+      ]
+    },
+    {
+      "categories": [
+        "ordinal_suffix"
+      ],
+      "values": [
+        "°",
+        "º",
+        "ª"
+      ]
+    },
+    {
+      "categories": [
+        "point"
+      ],
+      "values": [
+        "virgula",
+        "ponto"
+      ]
+    },
+    {
+      "categories": [
+        "point",
+        "ignore"
+      ],
+      "values": [
+        ","
+      ]
+    },
+    {
+      "categories": [
+        "fraction_separator"
+      ],
+      "values": [
+        "sobre",
+        "dividido",
+        "dividida",
+        "/",
+        "\\"
+      ]
+    },
+    {
+      "categories": [
+        "fraction_separator_secondary"
+      ],
+      "values": [
+        "por"
+      ]
+    },
+    {
+      "categories": [
+        "sign",
+        "positive"
+      ],
+      "values": [
+        "positivo",
+        "mais",
+        "+"
+      ]
+    },
+    {
+      "categories": [
+        "sign",
+        "negative"
+      ],
+      "values": [
+        "negativo",
+        "menos",
+        "-"
+      ]
+    },
+    {
+      "categories": [
+        "duration_separator"
+      ],
+      "values": [
+        "de",
+        "do",
+        "da",
+        "dos",
+        "das"
+      ]
+    }
+  ],
+  "number_mappings": [
+    {
+      "categories": [
+        "number",
+        "digit",
+        "digit_after_point"
+      ],
+      "values": {
+        "zero": 0,
+        "um": 1,
+        "dois": 2,
+        "tres": 3,
+        "quatro": 4,
+        "cinco": 5,
+        "seis": 6,
+        "sete": 7,
+        "oito": 8,
+        "nove": 9
+      }
+    },
+    {
+      "categories": [
+        "number",
+        "digit"
+      ],
+      "values": {
+        "uma": 1,
+        "duas": 2
+      }
+    },
+    {
+      "categories": [
+        "number",
+        "teen"
+      ],
+      "values": {
+        "dez": 10,
+        "onze": 11,
+        "doze": 12,
+        "treze": 13,
+        "catorze": 14,
+        "quatorze": 14,
+        "quinze": 15,
+        "dezasseis": 16,
+        "dezesseis": 16,
+        "dezassete": 17,
+        "dezessete": 17,
+        "dezoito": 18,
+        "dezanove": 19,
+        "dezenove": 19
+      }
+    },
+    {
+      "categories": [
+        "number",
+        "tens"
+      ],
+      "values": {
+        "vinte": 20,
+        "trinta": 30,
+        "quarenta": 40,
+        "cinquenta": 50,
+        "sessenta": 60,
+        "setenta": 70,
+        "oitenta": 80,
+        "noventa": 90
+      }
+    },
+    {
+      "categories": [
+        "number",
+        "hundred"
+      ],
+      "values": {
+        "cem": 100,
+        "cento": 100,
+        "duzentos": 200,
+        "duzentas": 200,
+        "trezentos": 300,
+        "trezentas": 300,
+        "quatrocentos": 400,
+        "quatrocentas": 400,
+        "quinhentos": 500,
+        "quinhentas": 500,
+        "seiscentos": 600,
+        "seiscentas": 600,
+        "setecentos": 700,
+        "setecentas": 700,
+        "oitocentos": 800,
+        "oitocentas": 800,
+        "novecentos": 900,
+        "novecentas": 900
+      }
+    },
+    {
+      "categories": [
+        "number",
+        "multiplier"
+      ],
+      "values": {
+        "mil": 1000,
+        "milhar": 1000,
+        "milhares": 1000,
+        "milhao": 1000000,
+        "milhoes": 1000000,
+        "biliao": 1000000000000,
+        "bilioes": 1000000000000,
+        "triliao": 1000000000000000000,
+        "trilioes": 1000000000000000000
+      }
+    },
+    {
+      "categories": [
+        "number",
+        "ordinal",
+        "digit"
+      ],
+      "values": {
+        "primeiro": 1,
+        "primeira": 1,
+        "primeiros": 1,
+        "primeiras": 1,
+        "segundo": 2,
+        "segunda": 2,
+        "segundos": 2,
+        "segundas": 2,
+        "terceiro": 3,
+        "terceira": 3,
+        "terceiros": 3,
+        "terceiras": 3,
+        "quarto": 4,
+        "quarta": 4,
+        "quartos": 4,
+        "quartas": 4,
+        "quinto": 5,
+        "quinta": 5,
+        "quintos": 5,
+        "quintas": 5,
+        "sexto": 6,
+        "sexta": 6,
+        "sextos": 6,
+        "sextas": 6,
+        "setimo": 7,
+        "setima": 7,
+        "setimos": 7,
+        "setimas": 7,
+        "septimo": 7,
+        "septima": 7,
+        "septimos": 7,
+        "septimas": 7,
+        "oitavo": 8,
+        "oitava": 8,
+        "oitavos": 8,
+        "oitavas": 8,
+        "nono": 9,
+        "nona": 9,
+        "nonos": 9,
+        "nonas": 9
+      }
+    },
+    {
+      "categories": [
+        "number",
+        "ordinal",
+        "teen"
+      ],
+      "values": {
+        "undecimo": 11,
+        "undecima": 11,
+        "undecimos": 11,
+        "undecimas": 11,
+        "duodecimo": 12,
+        "duodecima": 12,
+        "duodecimos": 12,
+        "duodecimas": 12
+      }
+    },
+    {
+      "categories": [
+        "number",
+        "ordinal",
+        "tens"
+      ],
+      "values": {
+        "decimo": 10,
+        "decima": 10,
+        "decimos": 10,
+        "decimas": 10,
+        "vigesimo": 20,
+        "vigesima": 20,
+        "vigesimos": 20,
+        "vigesimas": 20,
+        "trigesimo": 30,
+        "trigesima": 30,
+        "trigesimos": 30,
+        "trigesimas": 30,
+        "quadragesimo": 40,
+        "quadragesima": 40,
+        "quadragesimos": 40,
+        "quadragesimas": 40,
+        "quinquagesimo": 50,
+        "quinquagesima": 50,
+        "quinquagesimos": 50,
+        "quinquagesimas": 50,
+        "sexagesimo": 60,
+        "sexagesima": 60,
+        "sexagesimos": 60,
+        "sexagesimas": 60,
+        "septuagesimo": 70,
+        "septuagesima": 70,
+        "septuagesimos": 70,
+        "septuagesimas": 70,
+        "setuagesimo": 70,
+        "setuagesima": 70,
+        "setuagesimos": 70,
+        "setuagesimas": 70,
+        "octogesimo": 80,
+        "octogesima": 80,
+        "octogesimos": 80,
+        "octogesimas": 80,
+        "nonagesimo": 90,
+        "nonagesima": 90,
+        "nonagesimos": 90,
+        "nonagesimas": 90
+      }
+    },
+    {
+      "categories": [
+        "number",
+        "ordinal",
+        "hundred"
+      ],
+      "values": {
+        "centesimo": 100,
+        "centesima": 100,
+        "centesimos": 100,
+        "centesimas": 100,
+        "ducentesimo": 200,
+        "ducentesima": 200,
+        "ducentesimos": 200,
+        "ducentesimas": 200,
+        "trecentesimo": 300,
+        "trecentesima": 300,
+        "trecentesimos": 300,
+        "trecentesimas": 300,
+        "tricentesimo": 300,
+        "tricentesima": 300,
+        "tricentesimos": 300,
+        "tricentesimas": 300,
+        "quadringentesimo": 400,
+        "quadringentesima": 400,
+        "quadringentesimos": 400,
+        "quadringentesimas": 400,
+        "quingentesimo": 500,
+        "quingentesima": 500,
+        "quingentesimos": 500,
+        "quingentesimas": 500,
+        "sexcentesimo": 600,
+        "sexcentesima": 600,
+        "sexcentesimos": 600,
+        "sexcentesimas": 600,
+        "seiscentesimo": 600,
+        "seiscentesima": 600,
+        "seiscentesimos": 600,
+        "seiscentesimas": 600,
+        "septingentesimo": 700,
+        "septingentesima": 700,
+        "septingentesimos": 700,
+        "septingentesimas": 700,
+        "setingentesimo": 700,
+        "setingentesima": 700,
+        "setingentesimos": 700,
+        "setingentesimas": 700,
+        "octingentesimo": 800,
+        "octingentesima": 800,
+        "octingentesimos": 800,
+        "octingentesimas": 800,
+        "nongentesimo": 900,
+        "nongentesima": 900,
+        "nongentesimos": 900,
+        "nongentesimas": 900,
+        "noningentesimo": 900,
+        "noningentesima": 900,
+        "noningentesimos": 900,
+        "noningentesimas": 900
+      }
+    },
+    {
+      "categories": [
+        "number",
+        "ordinal",
+        "multiplier"
+      ],
+      "values": {
+        "milesimo": 1000,
+        "milesima": 1000,
+        "milesimos": 1000,
+        "milesimas": 1000,
+        "milionesimo": 1000000,
+        "milionesima": 1000000,
+        "milionesimos": 1000000,
+        "milionesimas": 1000000,
+        "bilionesimo": 1000000000000,
+        "bilionesima": 1000000000000,
+        "bilionesimos": 1000000000000,
+        "bilionesimas": 1000000000000,
+        "trilionesimo": 1000000000000000000,
+        "trilionesima": 1000000000000000000,
+        "trilionesimos": 1000000000000000000,
+        "trilionesimas": 1000000000000000000
+      }
+    },
+    {
+      "categories": [
+        "number",
+        "fraction_denominator"
+      ],
+      "values": {
+        "terco": 3,
+        "tercos": 3
+      }
+    },
+    {
+      "categories": [
+        "number",
+        "suffix_multiplier",
+        "half"
+      ],
+      "values": {
+        "meio": 0.5,
+        "meia": 0.5
+      }
+    },
+    {
+      "categories": [
+        "number",
+        "suffix_multiplier"
+      ],
+      "values": {
+        "meios": 0.5,
+        "meias": 0.5,
+        "metade": 0.5,
+        "metades": 0.5,
+        "par": 2,
+        "pares": 2,
+        "dupla": 2,
+        "duplas": 2,
+        "trio": 3,
+        "trios": 3,
+        "quarteto": 4,
+        "quartetos": 4,
+        "dezena": 10,
+        "dezenas": 10,
+        "duzia": 12,
+        "duzias": 12,
+        "quinzena": 15,
+        "quinzenas": 15,
+        "vintena": 20,
+        "vintenas": 20,
+        "centena": 100,
+        "centenas": 100,
+        "porcento": 0.01,
+        "%": 0.01,
+        "‰": 0.001
+      }
+    }
+  ],
+  "duration_words": {
+    "1 NANOS": [
+      "nanossegundo",
+      "nanossegundos",
+      "nanosegundo",
+      "nanosegundos",
+      "ns"
+    ],
+    "1 MICROS": [
+      "microssegundo",
+      "microssegundos",
+      "microsegundo",
+      "microsegundos",
+      "μs"
+    ],
+    "1 MILLIS": [
+      "milissegundo",
+      "milissegundos",
+      "milisegundo",
+      "milisegundos",
+      "ms"
+    ],
+    "1 SECONDS": [
+      "segundo",
+      "segundos",
+      "s",
+      "seg",
+      "segs"
+    ],
+    "1 MINUTES": [
+      "minuto",
+      "minutos",
+      "m",
+      "min",
+      "mins"
+    ],
+    "1 HOURS": [
+      "hora",
+      "horas",
+      "h",
+      "hr",
+      "hrs"
+    ],
+    "1 DAYS": [
+      "dia",
+      "dias",
+      "d"
+    ],
+    "1 WEEKS": [
+      "semana",
+      "semanas"
+    ],
+    "1 MONTHS": [
+      "mes",
+      "meses"
+    ],
+    "1 YEARS": [
+      "ano",
+      "anos"
+    ],
+    "1 DECADES": [
+      "decada",
+      "decadas",
+      "decenio",
+      "decenios"
+    ],
+    "1 CENTURIES": [
+      "seculo",
+      "seculos"
+    ],
+    "1 MILLENNIA": [
+      "milenio",
+      "milenios"
+    ]
+  },
+  "duration_restrict_after_number": [
+    "ns",
+    "μs",
+    "ms",
+    "s",
+    "m",
+    "h",
+    "d"
+  ]
+}
